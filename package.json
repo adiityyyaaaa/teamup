@@ -1,0 +1,20 @@
+{
+    "name": "teamup-matchmaking",
+    "version": "1.0.0",
+    "description": "Smart matchmaking service for sports players",
+    "main": "backend/services/matcher.js",
+    "scripts": {
+        "test": "cd tests && node test-matcher.js"
+    },
+    "keywords": [
+        "matchmaking",
+        "sports",
+        "geospatial",
+        "team-balancing"
+    ],
+    "author": "TeamUp",
+    "license": "MIT",
+    "dependencies": {
+        "mongoose": "^7.0.0"
+    }
+}
